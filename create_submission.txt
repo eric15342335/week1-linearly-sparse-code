@@ -1,0 +1,17 @@
+import numpy as np
+import pandas as pd
+
+import numpy as np
+import pandas as pd
+
+def create_submission(weights: np.ndarray, predictions: np.ndarray, file: str):
+    n = len(predictions)
+    repeated_weights = np.tile(weights, (n, 1))
+    data = {
+        "id": np.arange(1, n + 1),
+        "y_pred": predictions
+    }
+    for j in range(len(weights)):
+        data[f"w{j+1}"] = repeated_weights[:, j]
+    df = pd.DataFrame(data)
+    df.to_csv(f"{file}.csv", index=False)

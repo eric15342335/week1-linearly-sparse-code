@@ -1,0 +1,19 @@
+[project]
+name = "week1-linearly-sparse"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "isort>=7.0.0",
+    "numpy>=2.3.5",
+    "optuna>=4.6.0",
+    "optuna-dashboard>=0.20.0",
+    "pandas>=2.3.3",
+    "pyarrow>=22.0.0",
+    "pylint>=4.0.4",
+    "rich>=14.2.0",
+    "ruff>=0.14.9",
+    "scikit-learn>=1.8.0",
+    "tqdm>=4.67.1",
+]

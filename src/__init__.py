@@ -1,0 +1,1 @@
+"""Linearly Sparse competition package."""
